@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:59+09:00",
+ "updated_at": "2026-12-24T11:18+09:00",
  "months": [
   "202612",
   "202611",
@@ -8,128 +8,128 @@
  "gu": {
   "11110": {
    "name": "종로구",
-   "count": 372,
-   "new_today": 18
+   "count": 383,
+   "new_today": 11
   },
   "11140": {
    "name": "중구",
-   "count": 638,
-   "new_today": 35
+   "count": 656,
+   "new_today": 18
   },
   "11170": {
    "name": "용산구",
-   "count": 1563,
-   "new_today": 65
+   "count": 1637,
+   "new_today": 75
   },
   "11200": {
    "name": "성동구",
-   "count": 1612,
-   "new_today": 99
+   "count": 1681,
+   "new_today": 69
   },
   "11215": {
    "name": "광진구",
-   "count": 890,
-   "new_today": 41
+   "count": 932,
+   "new_today": 43
   },
   "11230": {
    "name": "동대문구",
-   "count": 1606,
-   "new_today": 93
+   "count": 1645,
+   "new_today": 39
   },
   "11260": {
    "name": "중랑구",
-   "count": 1342,
-   "new_today": 62
+   "count": 1369,
+   "new_today": 27
   },
   "11290": {
    "name": "성북구",
-   "count": 1500,
-   "new_today": 96
+   "count": 1533,
+   "new_today": 33
   },
   "11305": {
    "name": "강북구",
-   "count": 530,
-   "new_today": 35
+   "count": 547,
+   "new_today": 17
   },
   "11320": {
    "name": "도봉구",
-   "count": 983,
-   "new_today": 43
+   "count": 1002,
+   "new_today": 19
   },
   "11350": {
    "name": "노원구",
-   "count": 3183,
-   "new_today": 113
+   "count": 3225,
+   "new_today": 43
   },
   "11380": {
    "name": "은평구",
-   "count": 1607,
-   "new_today": 82
+   "count": 1640,
+   "new_today": 33
   },
   "11410": {
    "name": "서대문구",
-   "count": 1330,
-   "new_today": 82
+   "count": 1359,
+   "new_today": 29
   },
   "11440": {
    "name": "마포구",
-   "count": 2641,
-   "new_today": 134
+   "count": 2695,
+   "new_today": 54
   },
   "11470": {
    "name": "양천구",
-   "count": 2222,
-   "new_today": 123
+   "count": 2260,
+   "new_today": 38
   },
   "11500": {
    "name": "강서구",
-   "count": 3024,
-   "new_today": 109
+   "count": 3124,
+   "new_today": 100
   },
   "11530": {
    "name": "구로구",
-   "count": 1765,
-   "new_today": 108
+   "count": 1794,
+   "new_today": 29
   },
   "11545": {
    "name": "금천구",
-   "count": 553,
-   "new_today": 25
+   "count": 566,
+   "new_today": 13
   },
   "11560": {
    "name": "영등포구",
-   "count": 1880,
-   "new_today": 112
+   "count": 1935,
+   "new_today": 55
   },
   "11590": {
    "name": "동작구",
-   "count": 1638,
-   "new_today": 82
+   "count": 1670,
+   "new_today": 32
   },
   "11620": {
    "name": "관악구",
-   "count": 1143,
-   "new_today": 67
+   "count": 1218,
+   "new_today": 75
   },
   "11650": {
    "name": "서초구",
-   "count": 2779,
-   "new_today": 164
+   "count": 2845,
+   "new_today": 66
   },
   "11680": {
    "name": "강남구",
-   "count": 3804,
-   "new_today": 382
+   "count": 3970,
+   "new_today": 167
   },
   "11710": {
    "name": "송파구",
-   "count": 3833,
-   "new_today": 196
+   "count": 3900,
+   "new_today": 67
   },
   "11740": {
    "name": "강동구",
-   "count": 3224,
-   "new_today": 323
+   "count": 3431,
+   "new_today": 207
   }
  },
  "failed": [],
